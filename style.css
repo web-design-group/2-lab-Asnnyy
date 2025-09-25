@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    line-height: 1.5;
+    padding: 0;
+    margin: auto;
+    max-width: 1100px;
+}
+h1, h2, h3 {
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h1 {
+    font-size: 30px;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+h2 {
+    font-size: 24px;
+    margin: 10px 0 20px;
+}
+h3 {
+    font-size: 20px;
+    margin: 30px 0 15px;
+}
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    }
+nav {
+    margin-bottom: 40px;
+    border-bottom: 1px solid black;
+    padding-bottom: 15px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    padding: 5px;
+}
+nav a:hover {
+    color: darkolivegreen;
+}
+nav a:hover:after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: black;
+    transition: all 0.5s;
+}
+.container {
+    padding: 20px;
+}
+.text_c {
+    margin-bottom: 50px;
+}
+.img_c {
+    font-size: 14px;     
+    margin-top: 10px;    
+    color: gray;         
+    font-style: italic;
+}
+ul {
+    list-style: none;
+    margin-left: 0;
+    margin-bottom: 30px;
+    padding-left: 23px;
+}
+ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 15px;
+}
+ul li:before {
+    content: '-';
+    position: absolute;
+    left: 0;
+}
+aside {
+    position: absolute;
+    top: 118px;
+    right: 50px;
+    width: 300px;
+    border-left: 1px solid black; 
+    padding: 15px;  
+    margin: 0;      
+    font-style: italic;
+}
+footer {
+    margin-top: 80px;    
+    padding-top: 20px;   
+    font-size: 14px;     
+    color: grey;         
+}
+.float_l {
+    float: left;  
+    margin-right: 40px;       
+    max-width: 65%
+}
+.float_r {
+    float: right;  
+    margin-left: 40px;      
+    max-width: 45%
+}
+.clear {
+    clear: both;
+}
+.ht {
+    background-color: white; 
+    padding: 2px 5px;
+}
+#top {
+    padding: 40px 20px 20px;
+}
+#actor {
+    padding: 40px 20px 20px;
+}
+#actor_l {
+    padding-left: 0; 
+}
+#actor_l:before {
+    content: none;
+}
+#roles {
+    padding-left: 10px;
+}
+#roles h3 {
+    padding-left: 0px;
+    margin-left: 0;
+}
+#roles ul {
+    padding-left: 5px;
+}
